@@ -15,6 +15,30 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - **Validation**: Zod (`zod/v4`), `drizzle-zod`
 - **API codegen**: Orval (from OpenAPI spec)
 - **Build**: esbuild (CJS bundle)
+- **Frontend**: React + Vite + Tailwind CSS v4
+
+## Artifacts
+
+### Electronics Store (ecommerce)
+- **Path**: `artifacts/ecommerce/`
+- **Preview**: `/` (root)
+- **Type**: React + Vite web app (frontend-only)
+- **Description**: Modern e-commerce homepage for "TechVault" electronics store
+- **Features**:
+  - Sticky header with logo, search bar, category navigation, cart/account icons
+  - Hero banner slider with auto-advance and manual controls
+  - Features bar (Fast Delivery, Easy Returns, Best Price, 24/7 Support)
+  - Category grid (8 categories with icons)
+  - Trending products horizontal scroll
+  - Featured products grid (8 products with hover effects)
+  - Promotional banner (gradient, 28% off campaign)
+  - Home appliances section with filter tabs
+  - New arrivals horizontal scroll
+  - Top brand products with brand filter tabs
+  - Info/services section (4 cards)
+  - Multi-column footer with social icons
+- **Color theme**: Orange (#FF6B35) primary, Purple (#6B21A8) secondary
+- **Responsive**: Mobile, tablet, desktop
 
 ## Key Commands
 
